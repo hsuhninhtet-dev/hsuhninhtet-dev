@@ -44,6 +44,7 @@ working across **front-end and back-end**, from responsive UIs to server-side lo
 
 ### 📫 Reach me
 
+[![CV](https://img.shields.io/badge/📄_Download_CV-PDF-9B85C5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://hsuhninhtet-portfolio.netlify.app/cv.pdf)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hsuhninhtet.main@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hsu-hnin-htet-412612345/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-9B85C5?style=for-the-badge&logo=netlify&logoColor=white)](https://hsuhninhtet-portfolio.netlify.app)
